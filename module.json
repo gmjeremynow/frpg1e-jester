@@ -1,0 +1,37 @@
+{
+  "id": "frpg1e-jester",
+  "title": "Jester (Dragon #60) for 1e FRPG",
+  "description": "An optional non-player jester class for 1e FRPG, based on Roger Moore's \"The Jester\" (Dragon #60, April 1982): levels from Wit to High Jester, climbing, pick pockets, catching objects, morale, ventriloquism, scrolls at 16th level, and the jester's enchantment/charm spell list. Rules restated in plain words. Adds a Jester tab and compendia. Turn it on or off in Manage Modules.",
+  "version": "0.2.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "Jeremy Clifford"
+    }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "frpg1e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "0.37.0"
+        },
+        "manifest": "https://github.com/gmjeremynow/frpg1e/releases/latest/download/system.json"
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/jester.mjs"
+  ],
+  "styles": [
+    "styles/jester.css"
+  ],
+  "library": false,
+  "url": "https://github.com/gmjeremynow/frpg1e-jester",
+  "manifest": "https://github.com/gmjeremynow/frpg1e-jester/releases/latest/download/module.json",
+  "download": "https://github.com/gmjeremynow/frpg1e-jester/releases/download/v0.2.0/frpg1e-jester.zip"
+}

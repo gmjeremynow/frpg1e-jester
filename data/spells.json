@@ -1,0 +1,657 @@
+[
+ {
+  "name": "Animal Friendship",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "jester",
+   "level": 1,
+   "school": "Enchantment/Charm",
+   "reversible": false,
+   "components": "V, S, M",
+   "range": "1”",
+   "castingTime": "6 turns",
+   "duration": "Permanent",
+   "save": "Neg.",
+   "aoe": "One animal",
+   "description": "<p><em>Jester spell, 1st level (D). Each time a jester casts it there is a 1% chance (1% per spell level) that it misfires and has no effect.</em></p><p>The druid shows an animal (of at least animal intelligence, but no higher than semi-intelligent) that he or she wishes to be its friend. Only neutral animals can be attracted, befriended and trained. If the animal fails its saving throw versus magic when the spell begins, it stands quietly while the druid finishes casting, and afterwards follows the druid around.</p><p><strong>Training:</strong> the druid can teach it 3 specific “tricks” or tasks per point of intelligence it has. These are simple tasks, like those taught to a dog or similar pet. Each trick takes 1 week of training, and all training must be done within 3 months of gaining the animal. During training the animal will not harm the druid, but if left alone for more than 3 days it goes back to its natural state and behaves accordingly.</p><p><strong>Limit:</strong> the druid can attract up to 2 hit dice of animals per level, and can never have more hit dice of such animals than twice his or her level.</p><p><strong>Components:</strong> mistletoe and a piece of food the animal likes.</p>",
+   "source": "Dragon #60 (D, PHB)",
+   "rolls": []
+  },
+  "folder": "Level 1"
+ },
+ {
+  "name": "Charm Person",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "jester",
+   "level": 1,
+   "school": "Enchantment/Charm",
+   "reversible": false,
+   "components": "V, S",
+   "range": "12”",
+   "castingTime": "1 segment",
+   "duration": "Special",
+   "save": "Neg.",
+   "aoe": "One person",
+   "description": "<p><em>Jester spell, 1st level (M). Each time a jester casts it there is a 1% chance (1% per spell level) that it misfires and has no effect.</em></p><p>Apart from the differences given in the spell’s statistics, this is the same as the second level druid spell charm person or mammal (q.v.), but the magic-user can only charm persons: brownies, dwarves, elves, gnolls, gnomes, goblins, half-elves, halflings, half-orcs, hobgoblins, humans, kobolds, lizard men, nixies, orcs, pixies, sprites and troglodytes. Everything else said about that spell’s effects applies to persons.</p>",
+   "source": "Dragon #60 (M, PHB)",
+   "rolls": []
+  },
+  "folder": "Level 1"
+ },
+ {
+  "name": "Friends",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "jester",
+   "level": 1,
+   "school": "Enchantment/Charm",
+   "reversible": false,
+   "components": "V, S, M",
+   "range": "0",
+   "castingTime": "1 segment",
+   "duration": "1 round/level",
+   "save": "Special",
+   "aoe": "1” + 1”/level of spell caster radius sphere",
+   "description": "<p><em>Jester spell, 1st level (M). Each time a jester casts it there is a 1% chance (1% per spell level) that it misfires and has no effect.</em></p><p>Creatures within the area of effect make a saving throw versus magic. To those that fail, the caster’s charisma is temporarily raised by 2-8 points: they are very impressed and want very much to be the caster’s friends and help. To those that succeed, the caster’s charisma is temporarily lowered by 1-4 points: they feel uneasy around the caster and tend to find him or her irritating. The spell has no effect at all on creatures of animal intelligence or lower.</p><p><strong>Components:</strong> chalk (or white flour), lampblack (or soot) and vermillion, applied to the face before casting.</p>",
+   "source": "Dragon #60 (M, PHB)",
+   "rolls": [
+    {
+     "label": "Charisma change",
+     "kind": "other",
+     "formula": "",
+     "save": "",
+     "each": "",
+     "fn": "",
+     "charges": 0,
+     "note": "",
+     "mode": "",
+     "x": "",
+     "choices": [
+      {
+       "label": "Gain",
+       "formula": "2d4",
+       "rows": []
+      },
+      {
+       "label": "Loss",
+       "formula": "1d4",
+       "rows": []
+      }
+     ],
+     "table": {
+      "formula": "",
+      "rows": []
+     }
+    }
+   ]
+  },
+  "folder": "Level 1"
+ },
+ {
+  "name": "Hypnotism",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "jester",
+   "level": 1,
+   "school": "Enchantment/Charm",
+   "reversible": false,
+   "components": "V, S",
+   "range": "3”",
+   "castingTime": "1 segment",
+   "duration": "1 round + 1 round/level",
+   "save": "Neg.",
+   "aoe": "One to six creatures",
+   "description": "<p><em>Jester spell, 1st level (I). Each time a jester casts it there is a 1% chance (1% per spell level) that it misfires and has no effect.</em></p><p>The illusionist’s gestures and droning chant make 1 to 6 creatures susceptible to suggestion (see the third level magic-user spell suggestion). The suggestion is given after the hypnotism is cast, and until then the caster does not know whether the spell worked. The suggestion itself is not a spell, just a spoken urging. Creatures that make their saving throw are not hypnotized.</p>",
+   "source": "Dragon #60 (I, PHB)",
+   "rolls": [
+    {
+     "label": "Creatures affected",
+     "kind": "num",
+     "formula": "1d6",
+     "save": "",
+     "each": "",
+     "fn": "",
+     "charges": 0,
+     "note": "",
+     "mode": "",
+     "x": "",
+     "choices": [],
+     "table": {
+      "formula": "",
+      "rows": []
+     }
+    }
+   ]
+  },
+  "folder": "Level 1"
+ },
+ {
+  "name": "Sleep",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "jester",
+   "level": 1,
+   "school": "Enchantment/Charm",
+   "reversible": false,
+   "components": "V, S, M",
+   "range": "3” + 1“/level",
+   "castingTime": "1 segment",
+   "duration": "5 rounds/level",
+   "save": "None",
+   "aoe": "Special",
+   "description": "<p><em>Jester spell, 1st level (M). Each time a jester casts it there is a 1% chance (1% per spell level) that it misfires and has no effect.</em></p><p>Puts one or more creatures into a comatose slumber, except undead and certain other creatures specifically excluded (see 1e Fantasy RPG, MM). All the creatures affected must be within a 3” diameter circle, placed where the caster chooses within range. How many fall asleep depends on their hit dice:</p><table class=\"book-table\"><tr><th>Creature hit dice</th><th>Number affected</th></tr><tr><td>up to 1</td><td>4-16 (4d4)</td></tr><tr><td>1 + 1 to 2</td><td>2-8 (2d4)</td></tr><tr><td>2 + 1 to 3</td><td>1-4 (1d4)</td></tr><tr><td>3 + 1 to 4</td><td>1-2 (½d4, round off)</td></tr><tr><td>4 + 1 to 4 +4</td><td>0-1 (d4: 1 is affected on a 3 or 4)</td></tr></table><p>Slapping or wounding wakes a sleeper, but noise does not; waking takes 1 complete melee round. Sleeping creatures can be killed automatically, 1 per attacker per melee round.</p><p><strong>Component:</strong> a pinch of fine sand, rose petals, or a live cricket.</p>",
+   "source": "Dragon #60 (M, PHB)",
+   "rolls": [
+    {
+     "label": "Creatures affected",
+     "kind": "num",
+     "formula": "",
+     "save": "",
+     "each": "",
+     "fn": "",
+     "charges": 0,
+     "note": "",
+     "mode": "",
+     "x": "",
+     "choices": [
+      {
+       "label": "Up to 1 hit die",
+       "formula": "4d4",
+       "rows": []
+      },
+      {
+       "label": "1+1 to 2 hit dice",
+       "formula": "2d4",
+       "rows": []
+      },
+      {
+       "label": "2+1 to 3 hit dice",
+       "formula": "1d4",
+       "rows": []
+      },
+      {
+       "label": "3+1 to 4 hit dice (½d4, round off)",
+       "formula": "round(1d4/2)",
+       "rows": []
+      }
+     ],
+     "table": {
+      "formula": "",
+      "rows": []
+     }
+    },
+    {
+     "label": "4+1 to 4+4 hit dice",
+     "kind": "table",
+     "formula": "",
+     "save": "",
+     "each": "",
+     "fn": "",
+     "charges": 0,
+     "note": "",
+     "mode": "",
+     "x": "",
+     "choices": [],
+     "table": {
+      "formula": "1d4",
+      "rows": [
+       {
+        "lo": 1,
+        "hi": 2,
+        "text": "no creature affected",
+        "formula": "",
+        "kind": ""
+       },
+       {
+        "lo": 3,
+        "hi": 4,
+        "text": "1 creature affected",
+        "formula": "",
+        "kind": ""
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "folder": "Level 1"
+ },
+ {
+  "name": "Forget",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "jester",
+   "level": 2,
+   "school": "Enchantment/Charm",
+   "reversible": false,
+   "components": "V, S",
+   "range": "3”",
+   "castingTime": "2 segments",
+   "duration": "Permanent",
+   "save": "Neg.",
+   "aoe": "2“ × 2”",
+   "description": "<p><em>Jester spell, 2nd level (M). Each time a jester casts it there is a 2% chance (1% per spell level) that it misfires and has no effect.</em></p><p>Creatures in the area of effect forget the events of the previous round (the 1 minute before the spell was spoken), plus another minute for every 3 levels of the caster. It does not undo any charm, suggestion, geas, quest or similar spell, but the victim might forget the creature who placed such magic on it.</p><p>The caster chooses 1-4 creatures. Against 1, it saves versus magic at -2; against 2, each saves at -1; against 3 or 4, they save normally.</p><p>The lost memories can be restored by a cleric’s heal or restoration cast specially for this purpose, or by a wish, but by nothing else.</p>",
+   "source": "Dragon #60 (M, PHB)",
+   "rolls": []
+  },
+  "folder": "Level 2"
+ },
+ {
+  "name": "Ray of Enfeeblement",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "jester",
+   "level": 2,
+   "school": "Enchantment/Charm",
+   "reversible": false,
+   "components": "V, S",
+   "range": "1” + ¼”/level",
+   "castingTime": "2 segments",
+   "duration": "1 round/level",
+   "save": "Neg.",
+   "aoe": "One creature",
+   "description": "<p><em>Jester spell, 2nd level (M). Each time a jester casts it there is a 2% chance (1% per spell level) that it misfires and has no effect.</em></p><p>Weakens an opponent, reducing its strength, and the attacks that rely on it, by 25% or more: an extra 2% for each level of the caster beyond the third (27% at 4th level). Range and duration also depend on the caster’s level. A creature struck loses that percentage of the damage it does with physical attacks (missiles, thrusting/cutting/crushing weapons, biting, clawing, goring, kicking, constriction, etc.). The referee decides any other reductions suited to the creature. A successful saving throw negates the spell.</p>",
+   "source": "Dragon #60 (M, PHB)",
+   "rolls": []
+  },
+  "folder": "Level 2"
+ },
+ {
+  "name": "Scare",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "jester",
+   "level": 2,
+   "school": "Enchantment/Charm",
+   "reversible": false,
+   "components": "V, S, M",
+   "range": "1”",
+   "castingTime": "2 segments",
+   "duration": "3-12 rounds",
+   "save": "Neg.",
+   "aoe": "One creature",
+   "description": "<p><em>Jester spell, 2nd level (M). Each time a jester casts it there is a 2% chance (1% per spell level) that it misfires and has no effect.</em></p><p>A creature with fewer than 6 levels of experience/hit dice must save versus magic or fall into a fit of trembling and shaking. It does not drop what it holds unless it is encumbered. If cornered it will fight, but at -1 on “to hit” and damage rolls and on all saving throws.</p><p>It has no effect on elves, half-elves, undead (skeletons, zombies, ghouls, shadows, ghasts, wights, wraiths), larvae, lemures, manes, or clerics of any kind.</p><p><strong>Component:</strong> a bit of bone from an undead skeleton, zombie, ghoul, ghast or mummy.</p>",
+   "source": "Dragon #60 (M, PHB)",
+   "rolls": [
+    {
+     "label": "Duration (rounds)",
+     "kind": "dur",
+     "formula": "3d4",
+     "save": "",
+     "each": "",
+     "fn": "",
+     "charges": 0,
+     "note": "",
+     "mode": "",
+     "x": "",
+     "choices": [],
+     "table": {
+      "formula": "",
+      "rows": []
+     }
+    }
+   ]
+  },
+  "folder": "Level 2"
+ },
+ {
+  "name": "Trip",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "jester",
+   "level": 2,
+   "school": "Enchantment/Charm",
+   "reversible": false,
+   "components": "V, S, M",
+   "range": "Touch",
+   "castingTime": "4 segments",
+   "duration": "1 turn/level",
+   "save": "Neg",
+   "aoe": "One 10’ long object",
+   "description": "<p><em>Jester spell, 2nd level (D). Each time a jester casts it there is a 2% chance (1% per spell level) that it misfires and has no effect.</em></p><p>Cast on a length of vine, a stick, pole, rope or similar object. The object rises slightly off the ground and trips creatures crossing it unless they save versus magic. It can only trip as many creatures as are actually stepping over it; a 3’ long rope could trip only 1 man-sized creature. Very large creatures, such as elephants, are not affected at all.</p><p>A creature tripped while moving very fast (running) takes 1-6 (d6) hit points of damage and is stunned for 2-5 (d4 + 1) rounds if it falls on a very hard surface; on turf or other soft ground it is only stunned for 2-5 segments.</p><p>The object keeps tripping everyone who crosses it, including the caster, for the whole duration. Creatures aware of it and what it can do get +4 on their saving throws. It is 80% undetectable without magical detection.</p>",
+   "source": "Dragon #60 (D, PHB)",
+   "rolls": [
+    {
+     "label": "Damage when running on a hard surface",
+     "kind": "dmg",
+     "formula": "1d6",
+     "save": "",
+     "each": "",
+     "fn": "",
+     "charges": 0,
+     "note": "",
+     "mode": "",
+     "x": "",
+     "choices": [],
+     "table": {
+      "formula": "",
+      "rows": []
+     }
+    },
+    {
+     "label": "Stunned (rounds; segments on turf)",
+     "kind": "dur",
+     "formula": "1d4+1",
+     "save": "",
+     "each": "",
+     "fn": "",
+     "charges": 0,
+     "note": "",
+     "mode": "",
+     "x": "",
+     "choices": [],
+     "table": {
+      "formula": "",
+      "rows": []
+     }
+    }
+   ]
+  },
+  "folder": "Level 2"
+ },
+ {
+  "name": "Hold Animal",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "jester",
+   "level": 3,
+   "school": "Enchantment/Charm",
+   "reversible": false,
+   "components": "V, S, M",
+   "range": "8”",
+   "castingTime": "5 segments",
+   "duration": "2 rounds/level",
+   "save": "Neg.",
+   "aoe": "One to four animals",
+   "description": "<p><em>Jester spell, 3rd level (D). Each time a jester casts it there is a 3% chance (1% per spell level) that it misfires and has no effect.</em></p><p>Holds one to four animals rigid for 2 melee rounds per level of the druid. It affects normal or giant-sized mammals, birds and reptiles (apes, bears, crocodiles, dogs, eagles, foxes, giant beavers and similar animals), but not monsters such as centaurs, gorgons, harpies, naga, etc.</p><p><strong>Weight limit:</strong> 400 pounds of body weight per animal per level of the druid (100 pounds for non-mammals). An 8th level druid can hold up to four 3,200 pound mammals, or four 800 pound non-mammals such as birds or reptiles.</p><p><strong>Saving throws:</strong> the druid chooses how many animals to target; the more there are, the better each one’s chance to resist. Against 1 animal, it saves at -4; against 2, each saves at -2; against 3, each at -1; against 4, each saves normally.</p>",
+   "source": "Dragon #60 (D, PHB)",
+   "rolls": []
+  },
+  "folder": "Level 3"
+ },
+ {
+  "name": "Hold Person",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "jester",
+   "level": 3,
+   "school": "Enchantment/Charm",
+   "reversible": false,
+   "components": "V",
+   "range": "12”",
+   "castingTime": "3 segments",
+   "duration": "2 rounds/level",
+   "save": "Neg.",
+   "aoe": "One to four persons",
+   "description": "<p><em>Jester spell, 3rd level (M). Each time a jester casts it there is a 3% chance (1% per spell level) that it misfires and has no effect.</em></p><p>Like the second level cleric spell hold person (q.v.), this immobilizes creatures within range chosen by the caster. Against three or four persons, saving throws are normal; against two, each saves at -1; against one, the save is at -3.</p><p>If the spell is partly negated (as a ring of spell turning might do), it acts as a slow spell (q.v.) unless the saving throw succeeds.</p><p><strong>Affected creatures:</strong> brownies, dryads, dwarves, elves, gnolls, gnomes, goblins, half-elves, halflings, half-orcs, hobgoblins, humans, kobolds, lizard men, nixies, orcs, pixies, sprites and troglodytes.</p>",
+   "source": "Dragon #60 (M, PHB)",
+   "rolls": []
+  },
+  "folder": "Level 3"
+ },
+ {
+  "name": "Suggestion",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "jester",
+   "level": 3,
+   "school": "Enchantment/Charm",
+   "reversible": false,
+   "components": "V, M",
+   "range": "3”",
+   "castingTime": "3 segments",
+   "duration": "6 turns + 6 turns/level",
+   "save": "Neg.",
+   "aoe": "One creature",
+   "description": "<p><em>Jester spell, 3rd level (M). Each time a jester casts it there is a 3% chance (1% per spell level) that it misfires and has no effect.</em></p><p>The caster influences the target by speaking a few words (a phrase, or a sentence or two) suggesting a course of action. The target must understand the language. The suggestion must be worded to make the action sound reasonable: asking the creature to stab itself, throw itself onto a spear, set itself on fire, or do anything obviously harmful automatically breaks the spell.</p><p>But suggesting that a pool of acid is really pure water and a quick dip would be refreshing is another matter; so is urging a red dragon that it would profit from stopping its attack on the party, since together they could loot a rich treasure elsewhere. A suggestion can stay in effect a long time, as with that red dragon.</p><p>A successful saving throw negates the spell. A very reasonable suggestion may impose a penalty on the save (such as -1, -2, etc.) at the Dungeon Master’s discretion. Undead are not affected.</p><p><strong>Components:</strong> a snake’s tongue and either a bit of honeycomb or a drop of sweet oil.</p>",
+   "source": "Dragon #60 (M, PHB)",
+   "rolls": []
+  },
+  "folder": "Level 3"
+ },
+ {
+  "name": "Charm Monster",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "jester",
+   "level": 4,
+   "school": "Enchantment/Charm",
+   "reversible": false,
+   "components": "V, S",
+   "range": "6”",
+   "castingTime": "4 segments",
+   "duration": "Special",
+   "save": "Neg.",
+   "aoe": "Special",
+   "description": "<p><em>Jester spell, 4th level (M). Each time a jester casts it there is a 4% chance (1% per spell level) that it misfires and has no effect.</em></p><p>Like charm person (q.v.), but it affects any living creature, or several weaker ones: 2-8 1st level creatures, 1-4 2nd level creatures, 1 or 2 3rd level creatures, or 1 creature of 4th or higher level. An affected creature sees the caster as a friend, ally or companion to be treated well and protected. If they can communicate, it follows reasonable requests, instructions or orders very faithfully (cf. suggestion).</p><p>Charmed creatures eventually break free. The chance each week depends on the creature’s level or hit dice:</p><table class=\"book-table\"><tr><th>Monster level or hit dice</th><th>Chance per week of breaking the spell</th></tr><tr><td>1st or up to 2</td><td>5%</td></tr><tr><td>2nd or up to 3 + 2</td><td>10%</td></tr><tr><td>3rd or up to 4 + 4</td><td>15%</td></tr><tr><td>4th or up to 6</td><td>25%</td></tr><tr><td>5th or up to 7 + 2</td><td>35%</td></tr><tr><td>6th or up to 8 + 4</td><td>45%</td></tr><tr><td>7th or up to 10</td><td>60%</td></tr><tr><td>8th or up to 12</td><td>75%</td></tr><tr><td>9th or over 12</td><td>90%</td></tr></table><p>Overtly hostile acts by the caster automatically break the spell, or at least give the monster a new saving throw against it.</p>",
+   "source": "Dragon #60 (M, PHB)",
+   "rolls": []
+  },
+  "folder": "Level 4"
+ },
+ {
+  "name": "Confusion",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "jester",
+   "level": 4,
+   "school": "Enchantment/Charm",
+   "reversible": false,
+   "components": "V, S, M",
+   "range": "12”",
+   "castingTime": "4 segments",
+   "duration": "2 rounds + 1 round/level",
+   "save": "Special",
+   "aoe": "Up to 6” × 6”",
+   "description": "<p><em>Jester spell, 4th level (M). Each time a jester casts it there is a 4% chance (1% per spell level) that it misfires and has no effect.</em></p><p>Apart from the differences given in the spell’s statistics, this is identical to the seventh level druid spell confusion (q.v.), except that it affects a basic 2-16 creatures. <strong>Component:</strong> a set of three nut shells.</p>",
+   "source": "Dragon #60 (M, PHB)",
+   "rolls": [
+    {
+     "label": "Creatures affected (add the caster's level less the strongest opponent's, if positive)",
+     "kind": "num",
+     "formula": "2d8",
+     "save": "",
+     "each": "",
+     "fn": "",
+     "charges": 0,
+     "note": "",
+     "mode": "",
+     "x": "",
+     "choices": [],
+     "table": {
+      "formula": "",
+      "rows": []
+     }
+    },
+    {
+     "label": "Each confused creature's action",
+     "kind": "table",
+     "formula": "",
+     "save": "",
+     "each": "",
+     "fn": "",
+     "charges": 0,
+     "note": "",
+     "mode": "",
+     "x": "",
+     "choices": [],
+     "table": {
+      "formula": "1d100",
+      "rows": [
+       {
+        "lo": 1,
+        "hi": 10,
+        "text": "Wander away for 1 turn",
+        "formula": "",
+        "kind": ""
+       },
+       {
+        "lo": 11,
+        "hi": 60,
+        "text": "Stand confused for 1 round",
+        "formula": "",
+        "kind": ""
+       },
+       {
+        "lo": 61,
+        "hi": 80,
+        "text": "Attack nearest creature for 1 round",
+        "formula": "",
+        "kind": ""
+       },
+       {
+        "lo": 81,
+        "hi": 100,
+        "text": "Attack the caster or his or her party for 1 round",
+        "formula": "",
+        "kind": ""
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "folder": "Level 4"
+ },
+ {
+  "name": "Fumble",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "jester",
+   "level": 4,
+   "school": "Enchantment/Charm",
+   "reversible": false,
+   "components": "V, S, M",
+   "range": "1“/level",
+   "castingTime": "4 segments",
+   "duration": "1 round/level",
+   "save": "½",
+   "aoe": "1 creature",
+   "description": "<p><em>Jester spell, 4th level (M). Each time a jester casts it there is a 4% chance (1% per spell level) that it misfires and has no effect.</em></p><p>The target suddenly becomes clumsy and awkward. Running creatures trip and fall; those reaching for an item fumble and drop it; those using weapons drop them too. Getting up, or picking up the dropped object, usually takes the whole of the next melee round. Breakable items may be damaged when dropped. If the target makes its saving throw, it instead operates at one-half normal efficiency (cf. slow).</p><p><strong>Component:</strong> a dab of solidified milk fat.</p>",
+   "source": "Dragon #60 (M, PHB)",
+   "rolls": []
+  },
+  "folder": "Level 4"
+ },
+ {
+  "name": "Feeblemind",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "jester",
+   "level": 5,
+   "school": "Enchantment/Charm",
+   "reversible": false,
+   "components": "V, S, M",
+   "range": "1”/level",
+   "castingTime": "5 segments",
+   "duration": "Permanent",
+   "save": "Neg.",
+   "aoe": "One creature",
+   "description": "<p><em>Jester spell, 5th level (M). Each time a jester casts it there is a 5% chance (1% per spell level) that it misfires and has no effect.</em></p><p>Apart from the differences given in the spell’s statistics, this is the same as the sixth level druid spell feeblemind (q.v.). <strong>Component:</strong> a handful of small clay, crystal, glass or mineral spheres.</p>",
+   "source": "Dragon #60 (M, PHB)",
+   "rolls": []
+  },
+  "folder": "Level 5"
+ },
+ {
+  "name": "Hold Monster",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "jester",
+   "level": 5,
+   "school": "Enchantment/Charm",
+   "reversible": false,
+   "components": "V, S, M",
+   "range": "½”/level",
+   "castingTime": "5 segments",
+   "duration": "1 round/level",
+   "save": "Neg.",
+   "aoe": "One to four monsters (creature)",
+   "description": "<p><em>Jester spell, 5th level (M). Each time a jester casts it there is a 5% chance (1% per spell level) that it misfires and has no effect.</em></p><p>Immobilizes one to four creatures of any type within range and in sight of the caster, who chooses how many. Against three or four, each saves normally; against two, each saves at -1; against one, the save is at -3. A partly negated hold monster acts as a slow spell.</p><p><strong>Component:</strong> one hard metal bar or rod per monster, which can be as small as a three-penny nail.</p>",
+   "source": "Dragon #60 (M, PHB)",
+   "rolls": []
+  },
+  "folder": "Level 5"
+ },
+ {
+  "name": "Mass Suggestion",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "jester",
+   "level": 6,
+   "school": "Enchantment/Charm",
+   "reversible": false,
+   "components": "V, M",
+   "range": "3”",
+   "castingTime": "6 segments",
+   "duration": "4 turns + 4 turns/level",
+   "save": "Neg.",
+   "aoe": "One creature/level",
+   "description": "<p><em>Jester spell, 6th level (I). Each time a jester casts it there is a 6% chance (1% per spell level) that it misfires and has no effect.</em></p><p>The same as the third level spell suggestion, except that it affects one creature per level of the illusionist, all within the 3” range. The suggestion must be the same for everyone who hears it. If only one creature is targeted, it saves at -2.</p>",
+   "source": "Dragon #60 (I, PHB)",
+   "rolls": []
+  },
+  "folder": "Level 6"
+ },
+ {
+  "name": "Mass Charm",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "jester",
+   "level": 7,
+   "school": "Enchantment/Charm",
+   "reversible": false,
+   "components": "V",
+   "range": "½”/level",
+   "castingTime": "8 segments",
+   "duration": "Special",
+   "save": "Neg.",
+   "aoe": "Special",
+   "description": "<p><em>Jester spell, 7th level (M). Each time a jester casts it there is a 7% chance (1% per spell level) that it misfires and has no effect.</em></p><p>Works like charm person or charm monster (qq.v.), on either persons or monsters, but affects any number of creatures whose combined levels and/or hit dice do not exceed twice the caster’s level. All must be within range and within an area of at most 3” by 3”. The number of targets does not change the saving throws (cf. charm person and charm monster), but all targets save at -2 because of the spell’s power.</p>",
+   "source": "Dragon #60 (M, PHB)",
+   "rolls": []
+  },
+  "folder": "Level 7"
+ },
+ {
+  "name": "Irresistible Dance",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "jester",
+   "level": 8,
+   "school": "Enchantment/Charm",
+   "reversible": false,
+   "components": "V",
+   "range": "Touch",
+   "castingTime": "5 segments",
+   "duration": "2-5 rounds",
+   "save": "None",
+   "aoe": "Creature touched",
+   "description": "<p><em>Jester spell, 8th level (M). Each time a jester casts it there is an 8% chance (1% per spell level) that it misfires and has no effect. Printed “Otto’s Irresistible Dance”.</em></p><p>The target starts dancing, feet shuffling and tapping, and can do nothing but caper and prance. Its armor class worsens by 4, it cannot make saving throws, and its shield counts for nothing. The creature must be touched, possibly requiring a roll as if the caster were striking it in melee.</p>",
+   "source": "Dragon #60 (M, PHB)",
+   "rolls": []
+  },
+  "folder": "Level 8"
+ }
+]
