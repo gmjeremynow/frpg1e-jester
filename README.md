@@ -1,4 +1,4 @@
-# Jester (Dragon #60) for 1e FRPG, v0.2.0
+# Jester (Dragon #60) for 1e FRPG, v0.2.1
 
 An optional class module for the 1e FRPG system for Foundry VTT (system 0.37.0 or later). It adds the jester: a wandering joker who insults monsters, raises friends' spirits, catches thrown daggers and tosses them back, throws his or her voice, and casts a few charm spells. The article presents jesters as non-player characters. Turn the module on or off in Manage Modules.
 

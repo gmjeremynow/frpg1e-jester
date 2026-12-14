@@ -50,7 +50,7 @@ export const ALLOWED_WEAPONS = /club|dagger|scimitar|sling|staff|sword, (short|l
 
 export function classDef() {
   return {
-    label: "Jester (Dragon #60)", source: "Dragon #60", src: "Dragon #60",
+    label: "Jester", source: "Dragon #60", src: "Dragon #60",
     hitDie: 6, firstDice: 1, maxHD: 10, afterHP: 2, matrix: "thief", save: "thief",
     fighterCon: false, nonProf: -3,
     spells: [{ list: LIST, progression: "jester" }], wisBonusSpells: false,
